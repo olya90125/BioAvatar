@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "881133081770",
+    "project_id": "bioavatar-62445",
+    "storage_bucket": "bioavatar-62445.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881133081770:android:291a69d7220193e6d1acd3",
+        "android_client_info": {
+          "package_name": "com.example.bioavatar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASffG2cuWaDAoM110rnGPIROr425enBgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
